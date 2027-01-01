@@ -1,0 +1,14 @@
+{
+  "po_number": "PO-2026-1042",
+  "vendor": "Northstar Office Supply",
+  "tax_id": "US-84-2719503",
+  "tax_rate": 0.08,
+  "line_items": [
+    {
+      "sku": "PAPER-A4",
+      "description": "A4 copy paper, case",
+      "quantity": 10,
+      "unit_price": 4.5
+    }
+  ]
+}

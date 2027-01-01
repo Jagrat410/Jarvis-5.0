@@ -1,0 +1,7 @@
+[
+  {
+    "connector_name": "external.publish",
+    "handler_target": "Agentic_Workflows.connectors.approval_example:publish",
+    "requires_confirmation": true
+  }
+]

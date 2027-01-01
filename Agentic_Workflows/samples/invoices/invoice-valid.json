@@ -1,0 +1,19 @@
+{
+  "vendor": "Northstar Office Supply",
+  "tax_id": "US-84-2719503",
+  "invoice_number": "NS-INV-2026-0881",
+  "invoice_date": "2026-11-18",
+  "tax_rate": 0.08,
+  "line_items": [
+    {
+      "sku": "PAPER-A4",
+      "description": "A4 copy paper, case",
+      "quantity": 10,
+      "unit_price": 4.5,
+      "line_total": 45.0
+    }
+  ],
+  "subtotal": 45.0,
+  "tax_amount": 3.6,
+  "total_amount": 48.6
+}

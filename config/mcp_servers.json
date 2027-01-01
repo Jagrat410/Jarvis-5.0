@@ -1,0 +1,112 @@
+{
+  "servers": {
+    "trading-signals-mcp": {
+      "enabled": true,
+      "transport": "stdio",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "trading-signals-mcp"
+      ],
+      "allowed_tools": [
+        "fetchLongTermSignals",
+        "fetchShortTermSignals",
+        "fetchSwingTermSignals",
+        "fetchMicroTermSignals",
+        "fetchVolumeData",
+        "fetchSlopeData",
+        "fetchBookData",
+        "fetchHourCandleHistory",
+        "fetchFifteenMinuteCandleHistory",
+        "fetchThirtyMinuteCandleHistory",
+        "fetchOneMinuteCandleHistory"
+      ]
+    },
+    "context7": {
+      "id": "context7",
+      "name": "Context7",
+      "source_repo": "upstash/context7",
+      "transport": "http",
+      "url": "https://mcp.context7.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${CONTEXT7_API_KEY}"
+      },
+      "enabled": false
+    },
+    "playwright-mcp": {
+      "id": "playwright-mcp",
+      "name": "Playwright MCP",
+      "source_repo": "microsoft/playwright-mcp",
+      "transport": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--cdp-endpoint=http://127.0.0.1:9222"
+      ],
+      "enabled": true
+    },
+    "chrome-devtools-mcp": {
+      "id": "chrome-devtools-mcp",
+      "name": "Chrome DevTools MCP",
+      "source_repo": "ChromeDevTools/chrome-devtools-mcp",
+      "transport": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest",
+        "--no-usage-statistics"
+      ],
+      "env": {
+        "CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS": "1"
+      },
+      "enabled": true
+    },
+    "github-mcp": {
+      "id": "github-mcp",
+      "name": "GitHub MCP",
+      "source_repo": "github/github-mcp-server",
+      "transport": "http",
+      "url": "https://api.githubcopilot.com/mcp/readonly",
+      "headers": {
+        "Authorization": "Bearer ${GITHUB_PERSONAL_ACCESS_TOKEN}"
+      },
+      "enabled": false
+    },
+    "supabase-mcp": {
+      "id": "supabase-mcp",
+      "name": "Supabase MCP",
+      "source_repo": "supabase/mcp",
+      "transport": "http",
+      "url": "https://mcp.supabase.com/mcp?read_only=true",
+      "headers": {
+        "Authorization": "Bearer ${SUPABASE_ACCESS_TOKEN}"
+      },
+      "enabled": false
+    },
+    "vercel-mcp": {
+      "id": "vercel-mcp",
+      "name": "Vercel MCP",
+      "source_repo": "vercel/vercel-mcp-overview",
+      "transport": "http",
+      "url": "https://mcp.vercel.com",
+      "headers": {
+        "Authorization": "Bearer ${VERCEL_TOKEN}"
+      },
+      "enabled": false
+    },
+    "cloudflare-mcp": {
+      "id": "cloudflare-mcp",
+      "name": "Cloudflare MCP",
+      "source_repo": "cloudflare/mcp",
+      "transport": "http",
+      "url": "https://mcp.cloudflare.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${CLOUDFLARE_API_TOKEN}"
+      },
+      "enabled": false
+    }
+  }
+}

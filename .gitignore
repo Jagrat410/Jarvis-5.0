@@ -1,0 +1,52 @@
+﻿# Secrets & environment files
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+config/api_keys.json
+
+# Personal data, memory & browser profiles
+memory/
+data/
+logs/
+*.db
+*.sqlite
+*.sqlite3
+*long_term*
+*short_term*
+*memory*.json
+*conversation*.json
+*history*.json
+external_repos/.cdp_profile/
+
+# Virtual environments & caches
+venv/
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+node_modules/
+
+# Logs & temp files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Local backups, debug dumps & screenshots
+.jarvis_backups/
+inspect_*.txt
+permerror.png
+
+# Third-party repos & unrelated sub-projects
+external_repos/
+
+# Nested sub-projects with their own .git / .env
+jarvis-mvp/

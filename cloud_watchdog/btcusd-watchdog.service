@@ -1,0 +1,25 @@
+[Unit]
+Description=BTCUSD SMC Telegram Watchdog
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=cloud-watchdog
+Group=cloud-watchdog
+WorkingDirectory=/opt/cloud-watchdog
+EnvironmentFile=/etc/cloud-watchdog.env
+Environment=WATCHDOG_STATE_PATH=/var/lib/cloud-watchdog/state.json
+StateDirectory=cloud-watchdog
+ExecStart=/usr/bin/python3 -m cloud_watchdog.worker
+Restart=always
+RestartSec=10
+KillSignal=SIGTERM
+TimeoutStopSec=30
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/cloud-watchdog
+
+[Install]
+WantedBy=multi-user.target

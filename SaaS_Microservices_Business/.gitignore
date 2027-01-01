@@ -1,0 +1,13 @@
+.venv/
+**/.env
+**/.env.local
+**/.env.production
+**/*.pem
+**/*.key
+**/*.p12
+micro_repos/*
+!micro_repos/.gitkeep
+marketing_campaigns/*.json
+releases/*
+!releases/.gitkeep
+!releases/setup_jarvis.bat

@@ -1,0 +1,7 @@
+# Dependencies for the isolated SaaS pipeline only; not installed into JARVIS.
+playwright>=1.40,<2
+mcp>=1.10,<2
+stripe>=11,<13
+pyinstaller>=6,<7
+pytest>=8,<9
+ruff>=0.6,<1

@@ -1,0 +1,11 @@
+{
+  "snapshot_id": "79c9b29efc9c4cecb35aa9b9a2baf977",
+  "project_root": "C:\\Users\\jagra\\Downloads\\JARVIS 5.0\\JARVIS 5.0",
+  "files": [
+    {
+      "path": "actions/browser_control.py",
+      "existed": true,
+      "backup": "files/actions/browser_control.py"
+    }
+  ]
+}
